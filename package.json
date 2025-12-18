@@ -2,7 +2,7 @@
 	"name": "jetbrains-phpstorm",
 	"displayName": "jetbrains-phpstorm",
 	"description": "jetbrains-phpstorm",
-	"version": "1.0.0",
+	"version": "1.1.1",
 	"engines": {
 		"vscode": "^1.105.0"
 	},
@@ -11,7 +11,7 @@
 		"type": "git",
 		"url": "https://github.com/phantriviethoang/theme"
 	},
-	"icon": "images/CarbonIcon.png",
+	"icon": "images/jetbrains-phpstorm.png",
 	"categories": [
 		"Themes"
 	],
@@ -43,22 +43,23 @@
 			"editor.minimap.enabled": false,
 			"editor.minimap.maxColumn": 250,
 			"editor.scrollbar.horizontal": "hidden",
-			"editor.scrollbar.vertical": "hidden",
+			"editor.scrollbar.vertical": "auto",
+			"editor.scrollbar.verticalScrollbarSize": 7,
 			"editor.codeLens": false,
-			"editor.guides.indentation": false,
+			"editor.guides.indentation": true,
 			"editor.inlayHints.enabled": "off",
 			"editor.renderControlCharacters": false,
 			"editor.overviewRulerBorder": false,
 			"editor.hideCursorInOverviewRuler": true,
 			"editor.selectionHighlight": false,
 			"editor.semanticHighlighting.enabled": true,
-			"editor.occurrencesHighlight": "off",
-			"editor.matchBrackets": "never",
+			"editor.occurrencesHighlight": "singleFile",
+			"editor.matchBrackets": "always",
 			"editor.lightbulb.enabled": "off",
 			"editor.padding.top": 10,
 			"editor.stickyScroll.enabled": false,
 			"editor.cursorSurroundingLines": 5,
-			"editor.cursorBlinking": "solid",
+			"editor.cursorBlinking": "smooth",
 			"editor.cursorSmoothCaretAnimation": "on",
 			"editor.smoothScrolling": true,
 			"editor.tabCompletion": "on",
@@ -93,8 +94,8 @@
 			"workbench.navigationControl.enabled": false,
 			"window.commandCenter": false,
 			"workbench.colorTheme": "jetbrains-phpstorm",
-			"workbench.iconTheme": "carbon",
-			"workbench.productIconTheme": "carbon",
+			"workbench.iconTheme": "jetbrains-phpstorm",
+			"workbench.productIconTheme": "jetbrains-phpstorm",
 			"workbench.editor.scrollToSwitchTabs": true,
 			"workbench.editor.decorations.badges": false,
 			"workbench.editor.decorations.colors": false,
@@ -126,6 +127,16 @@
 				"**/.DS_Store": true,
 				"**/Thumbs.db": true,
 				"**/node_modules": true,
+				"**/storage": true,
+				"**/bootstrap/cache": true,
+				"**/.env": true,
+				"**/.env.*": true,
+				"**/tests": true,
+				"**/.editorconfig": true,
+				"**/artisan": true,
+				"**/composer.json": true,
+				"**/composer.lock": true,
+				"**/phpunit.xml": true,
 				"**/.eslintrc.json": true,
 				"**/.gitignore": true,
 				"**/.gitattributes": true,
@@ -201,6 +212,9 @@
 			"problems.decorations.enabled": false,
 			"chat.commandCenter.enabled": false,
 			"chat.editor.wordWrap": "on",
+			"chat.agent.enabled": false,
+			"chat.disableAIFeatures": true,
+			"chat.extensionUnification.enabled": false,
 			"security.workspace.trust.untrustedFiles": "open",
 			"extensions.ignoreRecommendations": true,
 			"emmet.triggerExpansionOnTab": true,
@@ -502,6 +516,23 @@
 				"id": "jetbrains-phpstorm",
 				"label": "jetbrains-phpstorm",
 				"path": "./product-icon-themes/jetbrains-phpstorm.json"
+			}
+		],
+		"snippets": [
+			{
+				"path": "./snippets/global.json.code-snippets"
+			},
+			{
+				"language": "javascriptreact",
+				"path": "./snippets/javascriptreact.json"
+			},
+			{
+				"language": "php",
+				"path": "./snippets/php.json"
+			},
+			{
+				"language": "vue",
+				"path": "./snippets/vue.json"
 			}
 		]
 	},

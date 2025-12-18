@@ -267,11 +267,23 @@
 		"file_actionscript": {
 			"iconPath": "./file/actionScript.svg"
 		},
+		"file_classabstract": {
+			"iconPath": "./file/classAbstract.svg"
+		},
 		"file_class": {
 			"iconPath": "./file/class.svg"
 		},
-		"file_classabstract": {
-			"iconPath": "./file/classAbstract.svg"
+		"file_enum": {
+			"iconPath": "./file/enum.svg"
+		},
+		"file_exception": {
+			"iconPath": "./file/exception.svg"
+		},
+		"file_interface": {
+			"iconPath": "./file/interface.svg"
+		},
+		"file_trait": {
+			"iconPath": "./file/trait.svg"
 		},
 		"file_php": {
 			"iconPath": "./file/php.svg"
@@ -454,6 +466,8 @@
 		"app": "folder_blue",
 		"core": "folder_blue",
 		"http": "folder_blue",
+		"factories": "folder_blue",
+		"seeders": "folder_blue",
 		"controller": "folder_alt",
 		"controllers": "folder_alt",
 		"routes": "folder_alt",
@@ -500,10 +514,21 @@
 	},
 	"fileNames": {
 		"functions.php": "file_php",
+		"getter.php": "file_php",
 		"Pest.php": "file_pest",
-		"Database.php": "file_class",
 		"Response.php": "file_class",
 		"Validator.php": "file_class",
+		"customer.php": "file_class",
+		"paymentProfile.php": "file_class",
+		"transaction.php": "file_class",
+		"InstalledVersion.php": "file_class",
+		"ClassLoader.php": "file_class",
+		"DebtCollector.php": "file_interface",
+		"CappuccinoTrait.php": "file_trait",
+		"LatteTrait.php": "file_trait",
+		"RoundingMode.php": "file_enum",
+		"MissingBillingInfoException.php": "file_exception",
+		"ValidationException.php": "file_exception",
 		"next.config.js": "file_nextjs",
 		"next.config.mjs": "file_nextjs",
 		"next.config.ts": "file_nextjs",
@@ -693,7 +718,6 @@
 		"http": "file_http",
 		"rest": "file_http",
 		"as": "file_actionscript",
-
 		"app/php": "file_class",
 		"Middleware/php": "file_class",
 		"Core/php": "file_class",
@@ -707,13 +731,27 @@
 		"factories/php": "file_class",
 		"migrations/php": "file_class",
 		"seeders/php": "file_class",
-
+		"Notification/php": "file_class",
+		"Paddle/php": "file_class",
+		"Stripe/php": "file_class",
+		"Calculator/php": "file_class",
+		"Internal/php": "file_class",
+		"Map/php": "file_class",
+		"Builder/php": "file_class",
+		"Codec/php": "file_class",
+		"Number/php": "file_class",
+		"Time/php": "file_class",
+		"Generator/php": "file_class",
+		"Guid/php": "file_class",
 		"Controllers/php": "file_classabstract",
-
+		"Validator/php": "file_interface",
+		"Interfaces/php": "file_interface",
+		"Fields/php": "file_interface",
+		"Exception/php": "file_exception",
 		"tests/php": "file_testclass",
 		"Feature/php": "file_testclass",
 		"Unit/php": "file_testclass",
-
+		"Tool/php": "file_trait",
 		"php": "file_php",
 		"blade.php": "file_laravel",
 		"livewire.php": "file_laravel",
@@ -792,19 +830,5 @@
 		"code-workspace": "file_vscode",
 		"code-profile": "file_vscode",
 		"code-snippets": "file_vscode"
-	},
-	"fonts": [
-		{
-			"id": "JetBrainsMono",
-			"src": [
-				{
-					"path": "./fonts/JetBrainsMono-Regular.woff",
-					"format": "woff"
-				}
-			],
-			"weight": "normal",
-			"style": "normal",
-			"size": "100%"
-		}
-	]
+	}
 }
