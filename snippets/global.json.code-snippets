@@ -1,4 +1,23 @@
 {
+    "HTML Document": {
+        "prefix": "docs",
+        "body": [
+            "<!doctype html>",
+            "<html lang=\"${1:en}\">",
+            "<head>",
+            "    <meta charset=\"${2:UTF-8}\">",
+            "    <meta name=\"viewport\"",
+            "        content=\"width=${3:device-width}, user-scalable=${4:no}, initial-scale=${5:1.0}, maximum-scale=${6:1.0}, minimum-scale=${7:1.0}\">",
+            "    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=${8:edge}\">",
+            "    <title>${9:Document}</title>",
+            "</head>",
+            "<body>",
+            "    $0",
+            "</body>",
+            "</html>"
+        ],
+        "description": "HTML boilerplate"
+    },
     "Tailwind CDN": {
         "prefix": "tailwind",
         "body": [
@@ -46,6 +65,15 @@
         "prefix": "dqa",
         "body": "document.querySelectorAll('.$1')",
         "description": "document.querySelectorAll"
+    },
+    "fun - function name()": {
+        "prefix": "fun",
+        "body": [
+            "function $1($2) {",
+            "    $3",
+            "}"
+        ],
+        "description": "Func declaration"
     },
     "fn - function name()": {
         "prefix": "fn",
@@ -124,4 +152,13 @@
         ],
         "description": "PHP short echo tag"
     },
+    "Function snippet": {
+        "prefix": "ff",
+        "body": [
+            "function ${1:}(${2:}) {",
+            "\t$0",
+            "}"
+        ],
+        "description": "Function snippet"
+    }
 }
