@@ -2,7 +2,7 @@
 	"name": "jetbrains-phpstorm",
 	"displayName": "jetbrains-phpstorm",
 	"description": "jetbrains-phpstorm",
-	"version": "1.1.5",
+	"version": "1.1.9",
 	"engines": {
 		"vscode": "^1.105.0"
 	},
@@ -18,11 +18,14 @@
 	"contributes": {
 		"configurationDefaults": {
 			"editor.guides.indentation": true,
-			"editor.glyphMargin": true,
-			"editor.folding": false,
+			"editor.glyphMargin": false,
+			"editor.folding": true,
 			"editor.renderWhitespace": "none",
 			"editor.rulers": [
-				{}
+				{
+					"column": 0,
+					"color": "#323438"
+				}
 			],
 			"editor.guides.highlightActiveIndentation": false,
 			"breadcrumbs.enabled": false,
@@ -65,7 +68,7 @@
 			"editor.padding.top": 10,
 			"editor.stickyScroll.enabled": false,
 			"editor.cursorSurroundingLines": 5,
-			"editor.cursorBlinking": "blink",
+			"editor.cursorBlinking": "smooth",
 			"editor.cursorSmoothCaretAnimation": "on",
 			"editor.smoothScrolling": true,
 			"editor.tabCompletion": "on",
@@ -111,12 +114,12 @@
 			"workbench.editor.showTabs": "none",
 			"workbench.statusBar.visible": false,
 			"window.newWindowDimensions": "inherit",
-			"window.title": "${activeEditorShort}",
 			"window.density.editorTabHeight": "compact",
 			"window.menuBarVisibility": "toggle",
 			"window.customTitleBarVisibility": "never",
 			"window.titleBarStyle": "native",
-			"window.title": "${activeEditorShort}${separator}${activeFolderShort}",
+			"window.title": "${activeFolderShort}${separator}${activeEditorShort}",
+			"window.titleSeparator": "/",
 			"files.autoSave": "afterDelay",
 			"files.autoSaveDelay": 500,
 			"files.trimTrailingWhitespace": true,
@@ -194,7 +197,6 @@
 				"*.css": "*.min.css",
 				"artisan": ".phpstorm.meta.php",
 				"*Controller.php": "*Request.php, *Resource.php",
-				"web.php": "api.php, console.php, channels.php",
 				"*.test.php": "*.snap",
 				"tsconfig.json": "tsconfig.*",
 				"phpunit.xml": "phpunit.xml.dist",
@@ -202,6 +204,7 @@
 				".gitattributes": ".gitattributes.*",
 				".gitmodules": ".gitmodules.*",
 				".gitignore": ".gitattributes",
+				".prettierrc": ".prettierignore",
 				"README.md": "README.*",
 				"*.patch": "*.rej, *.orig",
 				"*.md": "*.md~"
@@ -286,9 +289,9 @@
 			"quokka.fontSize": 16,
 			"quokka.showOutputOnStart": false,
 			"quokka.useOutputPanel": false,
-			"vim.cursorStylePerMode.visualblock": "block-outline",
-			"vim.cursorStylePerMode.visualline": "block-outline",
-			"vim.cursorStylePerMode.visual": "block-outline",
+			"vim.cursorStylePerMode.visualblock": "block",
+			"vim.cursorStylePerMode.visualline": "block",
+			"vim.cursorStylePerMode.visual": "block",
 			"vim.camelCaseMotion.enable": true,
 			"vim.easymotion": true,
 			"vim.easymotionDimColor": "#bcbec4a8",

@@ -141,6 +141,9 @@
 		"file_tsconfig": {
 			"iconPath": "./file/tsconfig.svg"
 		},
+		"file_jsconfig": {
+			"iconPath": "./file/jsconfig.svg"
+		},
 		"file_csv": {
 			"iconPath": "./file/csv.svg"
 		},
@@ -275,6 +278,9 @@
 		},
 		"file_classabstract": {
 			"iconPath": "./file/classAbstract.svg"
+		},
+		"file_enum": {
+			"iconPath": "./file/enum.svg"
 		},
 		"file_exception": {
 			"iconPath": "./file/exception.svg"
@@ -528,6 +534,11 @@
 		"next.config.mts": "file_nextjs",
 		"artisan": "file_laravel",
 		"composer.json": "file_composer",
+		"component.json": "file_config",
+		"components.json": "file_config",
+		"jsconfig.json": "file_jsconfig",
+		"jsconfig.app.json": "file_jsconfig",
+		"jsconfig.node.json": "file_jsconfig",
 		"tsconfig.json": "file_tsconfig",
 		"tsconfig.app.json": "file_tsconfig",
 		"tsconfig.node.json": "file_tsconfig",
@@ -713,35 +724,47 @@
 		"as": "file_actionscript",
 		"app/php": "file_class",
 		"Console/php": "file_class",
+		"Settings/php": "file_class",
 		"Middleware/php": "file_class",
 		"Requests/php": "file_class",
+		"Resources/php": "file_class",
+		"Enum/php": "file_enum",
 		"Exceptions/php": "file_exception",
 		"Http/php": "file_class",
 		"Core/php": "file_class",
 		"Forms/php": "file_class",
 		"Jobs/php": "file_class",
+		"Queue/php": "file_class",
+		"Events/php": "file_class",
 		"Mail/php": "file_class",
 		"Models/php": "file_class",
 		"Api/php": "file_class",
 		"V1/php": "file_class",
 		"Policies/php": "file_class",
 		"Providers/php": "file_class",
+		"View/php": "file_class",
 		"Traits/php": "file_trait",
 		"Components/php": "file_class",
 		"factories/php": "file_class",
 		"seeders/php": "file_class",
 		"migrations/php": "file_classAnonymous",
 		"Controllers/php": "file_classabstract",
+		"Auth/php": "file_classabstract",
+
 		"mail/blade.php": "blade",
+		"auth/blade.php": "blade",
 		"jobs/blade.php": "blade",
 		"components/blade.php": "blade",
+		"resources/blade.php": "blade",
+		"view/blade.php": "blade",
 		"Internal/php": "file_class",
 		"Calculator/php": "file_class",
 		"Map/php": "file_class",
 		"Actions/php": "file_class",
+		"Services/php": "file_class",
 		"Fortify/php": "file_class",
 		"Jetstream/php": "file_class",
-		"Notification/php": "file_class",
+		"Notifications/php": "file_class",
 		"Paddle/php": "file_class",
 		"Stripe/php": "file_class",
 		"Validator/php": "file_interface",
@@ -751,6 +774,7 @@
 		"Feature/php": "file_pesttest",
 		"Unit/php": "file_pesttest",
 		"Tool/php": "file_trait",
+
 		"config/php": "file_php",
 		"php": "file_php",
 		"blade.php": "file_laravel",
