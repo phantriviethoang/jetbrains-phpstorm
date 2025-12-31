@@ -443,15 +443,17 @@
 				"foreground": "#BABABA"
 			}
 		},
-		{
-			"scope": [
-				"meta.tag.other.unrecognized.html.derivative entity.name.tag.html"
-			],
-			"settings": {
-				// "foreground": "#C77DBBFF"
-				"foreground": "#F75464FF"
-			}
-		},
+
+		// {
+		// 	"scope": [
+		// 		"meta.tag.other.unrecognized.html.derivative entity.name.tag.html"
+		// 	],
+		// 	"settings": {
+		// 		// "foreground": "#C77DBBFF"
+		// 		"foreground": "#F75464FF"
+		// 	}
+		// },
+
 		{
 			"scope": [
 				"meta.tag.custom.start.html entity.name.tag.html",
