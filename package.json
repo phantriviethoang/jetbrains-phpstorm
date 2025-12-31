@@ -2,7 +2,7 @@
 	"name": "jetbrains-phpstorm",
 	"displayName": "jetbrains-phpstorm",
 	"description": "jetbrains-phpstorm",
-	"version": "1.2.3",
+	"version": "1.2.4",
 	"engines": {
 		"vscode": "^1.105.0"
 	},
@@ -28,7 +28,7 @@
 				}
 			],
 			"editor.guides.highlightActiveIndentation": false,
-			"breadcrumbs.enabled": false,
+			"breadcrumbs.enabled": true,
 			"editor.renderLineHighlight": "all",
 			"scm.diffDecorations": "gutter",
 			"editor.fontSize": 15,
@@ -131,6 +131,7 @@
 			},
 			"files.exclude": {
 				"**/.git": true,
+				"**/.github": true,
 				"**/.svn": true,
 				"**/.hg": true,
 				"**/.DS_Store": true,
@@ -152,6 +153,7 @@
 				"**/.gitattributes": true,
 				"**/.vscode": true,
 				"**/.prettierrc": true,
+				"**/prettier.config.*": true,
 				"**/vite.config.*": true,
 				"**/jsconfig.json": true,
 				"**/tsconfig.json": true,
@@ -463,7 +465,8 @@
 				"editor.defaultFormatter": "vscode.json-language-features"
 			},
 			"vscode_custom_css.imports": [
-				"file://${userHome}/.config/Code/custom.css"
+				"file://${userHome}/.config/Code/custom.css",
+				"file://${userHome}/.config/Code/custom.js"
 			],
 			"sqlite3-editor.ui.minimizePanel": true,
 			"vue.autoInsert.dotValue": true,
@@ -614,6 +617,7 @@
 				"sequi",
 				"Laracasts",
 				"laravel",
+				"Lary",
 				"Livewire",
 				"phpunit",
 				"NIGHTWATCH_ENABLED",
