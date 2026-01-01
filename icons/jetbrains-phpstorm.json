@@ -21,6 +21,9 @@
 		"folder_docs": {
 			"iconPath": "./folder/folder_docs.svg"
 		},
+		"folder_exclude": {
+			"iconPath": "./folder/folder_exclude.svg"
+		},
 		"folder_framework": {
 			"iconPath": "./folder/folder_framework.svg"
 		},
@@ -62,6 +65,9 @@
 		},
 		"folder_test": {
 			"iconPath": "./folder/folder_test.svg"
+		},
+		"folder_test_root": {
+			"iconPath": "./folder/folder_test_root.svg"
 		},
 		"folder_vendor": {
 			"iconPath": "./folder/folder_vendor.svg"
@@ -477,14 +483,14 @@
 		"http": "folder_blue",
 		"seeders": "folder_blue",
 		"factories": "folder_blue",
-		"controller": "folder_alt",
-		"controllers": "folder_alt",
-		"routes": "folder_alt",
-		"models": "folder_alt",
-		"views": "folder_dark",
-		"component": "folder_dark",
-		"components": "folder_dark",
-		"node_modules": "folder_alt",
+		// "controller": "folder_alt",
+		// "controllers": "folder_alt",
+		// "routes": "folder_alt",
+		// "models": "folder_alt",
+		// "views": "folder_dark",
+		// "component": "folder_dark",
+		// "components": "folder_dark",
+		"node_modules": "folder_exclude",
 		"android": "folder_android",
 		"database": "folder_database",
 		"db": "folder_database",
@@ -507,7 +513,7 @@
 		"tests": "folder_test",
 		"test": "folder_test",
 		"testdata": "folder_test",
-		"vendor": "folder_vendor",
+		"vendor": "folder_exclude",
 		"windows": "folder_windows",
 		"web": "folder_www",
 		"www": "folder_www",
@@ -525,7 +531,6 @@
 		"functions.php": "file_php",
 		"getter.php": "file_php",
 		"Pest.php": "file_pest",
-		// "Database.php": "file_class",
 		"Response.php": "file_class",
 		"Validator.php": "file_class",
 		"next.config.js": "file_nextjs",
@@ -633,6 +638,7 @@
 		"go.work": "file_gowork",
 		"Directory.Build.props": "file_buildprops",
 		"main.go": "file_go_run",
+		"LICENSE": "file_markdown",
 		"conftest.py": "file_python_tests",
 		"__init__.py": "file_python_console",
 		"Jenkinsfile": "file_jenkins"
@@ -725,6 +731,7 @@
 		"app/php": "file_class",
 		"Console/php": "file_class",
 		"Settings/php": "file_class",
+		"TwoFactor/php": "file_class",
 		"Middleware/php": "file_class",
 		"Requests/php": "file_class",
 		"Resources/php": "file_class",
@@ -738,6 +745,7 @@
 		"Events/php": "file_class",
 		"Mail/php": "file_class",
 		"Models/php": "file_class",
+		"Eloquent/php": "file_class",
 		"Api/php": "file_class",
 		"V1/php": "file_class",
 		"Policies/php": "file_class",
@@ -853,6 +861,7 @@
 		"code-workplace": "file_vscode",
 		"code-workspace": "file_vscode",
 		"code-profile": "file_vscode",
-		"code-snippets": "file_vscode"
+		"code-snippets": "file_vscode",
+		"vscodeignore": "file_vscode"
 	}
 }
