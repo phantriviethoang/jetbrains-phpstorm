@@ -138,6 +138,9 @@
 		"file_laravel": {
 			"iconPath": "./file/laravel.svg"
 		},
+		"file_livewire": {
+			"iconPath": "./file/livewire.svg"
+		},
 		"file_javascript": {
 			"iconPath": "./file/javaScript.svg"
 		},
@@ -491,6 +494,8 @@
 		// "component": "folder_dark",
 		// "components": "folder_dark",
 		"node_modules": "folder_exclude",
+		"debugbar": "folder_exclude",
+		"framework": "folder_exclude",
 		"android": "folder_android",
 		"database": "folder_database",
 		"db": "folder_database",
@@ -738,7 +743,10 @@
 		"Enum/php": "file_enum",
 		"Exceptions/php": "file_exception",
 		"Http/php": "file_class",
+		"Livewire/php": "file_class",
 		"Core/php": "file_class",
+		"Facades/php": "file_class",
+		"Rules/php": "file_class",
 		"Forms/php": "file_class",
 		"Jobs/php": "file_class",
 		"Queue/php": "file_class",
@@ -759,6 +767,7 @@
 		"Controllers/php": "file_classabstract",
 		"Auth/php": "file_classabstract",
 
+		"livewire/blade.php": "file_livewire",
 		"mail/blade.php": "blade",
 		"auth/blade.php": "blade",
 		"jobs/blade.php": "blade",
@@ -786,7 +795,7 @@
 		"config/php": "file_php",
 		"php": "file_php",
 		"blade.php": "file_laravel",
-		"livewire.php": "file_laravel",
+		"livewire.php": "file_livewire",
 		"view.php": "file_laravel",
 		"template.php": "file_laravel",
 		"html.php": "file_laravel",

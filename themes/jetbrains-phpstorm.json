@@ -54,7 +54,7 @@
 		"editor.wordHighlightStrongBackground": "#717c7625",
 		"editorBracketMatch.background": "#42454a",
 		"editorBracketMatch.border": "#42454a",
-		"editorGroup.emptyBackground": "#252729",
+		"editorGroup.emptyBackground": "#1e1f22",
 		"editorGroupHeader.noTabsBackground": "#1e1f22",
 		"editorGroupHeader.tabsBackground": "#1e1f22",
 		"editorGutter.addedBackground": "#549159",
