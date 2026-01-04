@@ -2,7 +2,7 @@
 	"name": "jetbrains-phpstorm",
 	"displayName": "jetbrains-phpstorm",
 	"description": "jetbrains-phpstorm",
-	"version": "1.3.2",
+	"version": "1.3.4",
 	"engines": {
 		"vscode": "^1.105.0"
 	},
@@ -78,6 +78,7 @@
 				"strings": true,
 				"other": true
 			},
+			"editor.quickSuggestionsDelay": 0,
 			"editor.screenReaderAnnounceInlineSuggestion": false,
 			"editor.accessibilitySupport": "off",
 			"editor.multiCursorModifier": "ctrlCmd",
@@ -104,7 +105,7 @@
 			"window.commandCenter": false,
 			"workbench.colorTheme": "jetbrains-phpstorm",
 			"workbench.iconTheme": "jetbrains-phpstorm",
-			"workbench.productIconTheme": "jetbrains-phpstorm",
+			"workbench.productIconTheme": "Feather Icons",
 			"workbench.editor.scrollToSwitchTabs": true,
 			"workbench.editor.decorations.badges": false,
 			"workbench.editor.decorations.colors": false,
@@ -144,11 +145,11 @@
 				"**/_ide_helper.php": true,
 				"**/composer.lock": true,
 				"**/package-lock.json": true,
-				"storage": true,
+				"storage/framework/views": true,
 				".phpunit.result.cache": true
 			},
 			"terminal.integrated.fontSize": 15,
-			"terminal.integrated.lineHeight": 1.1,
+			"terminal.integrated.lineHeight": 1.2,
 			"terminal.integrated.fontFamily": "JetBrains Mono, MonoLisa",
 			"terminal.integrated.enableMultiLinePasteWarning": "never",
 			"terminal.integrated.suggest.enabled": true,
@@ -294,6 +295,69 @@
 					],
 					"commands": [
 						"workbench.action.previousEditor"
+					]
+				},
+				{
+					"before": [
+						"<leader>",
+						"m"
+					],
+					"commands": [
+						"editor.emmet.action.matchTag"
+					]
+				},
+				{
+					"before": [
+						"z",
+						"n"
+					],
+					"commands": [
+						"editor.emmet.action.nextEditPoint"
+					]
+				},
+				{
+					"before": [
+						"z",
+						"p"
+					],
+					"commands": [
+						"editor.emmet.action.prevEditPoint"
+					]
+				},
+				{
+					"before": [
+						"<leader>",
+						"i"
+					],
+					"commands": [
+						"editor.emmet.action.selectNextItem"
+					]
+				},
+				{
+					"before": [
+						"<leader>",
+						"o"
+					],
+					"commands": [
+						"editor.emmet.action.selectPrevItem"
+					]
+				},
+				{
+					"before": [
+						"<leader>",
+						"u"
+					],
+					"commands": [
+						"editor.emmet.action.updateTag"
+					]
+				},
+				{
+					"before": [
+						"<leader>",
+						"t"
+					],
+					"commands": [
+						"editor.emmet.action.splitJoinTag"
 					]
 				},
 				{
@@ -601,9 +665,9 @@
 		],
 		"productIconThemes": [
 			{
-				"id": "jetbrains-phpstorm",
-				"label": "jetbrains-phpstorm",
-				"path": "./product-icon-themes/jetbrains-phpstorm.json"
+				"id": "feather-icons",
+				"label": "Feather Icons",
+				"path": "./product-icon-themes/feather-icons.json"
 			}
 		],
 		"snippets": [
