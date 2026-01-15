@@ -3,16 +3,14 @@
         "prefix": "docs",
         "body": [
             "<!doctype html>",
-            "<html lang=\"${1:en}\">",
+            "<html lang=\"en\">",
             "<head>",
-            "    <meta charset=\"${2:UTF-8}\">",
-            "    <meta name=\"viewport\"",
-            "        content=\"width=${3:device-width}, user-scalable=${4:no}, initial-scale=${5:1.0}, maximum-scale=${6:1.0}, minimum-scale=${7:1.0}\">",
-            "    <meta http-equiv=\"X-UA-Compatible\" content=\"ie=${8:edge}\">",
-            "    <title>${9:Document}</title>",
+            "  <meta charset=\"UTF-8\" />",
+            "  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+            "  <title>$1</title>",
             "</head>",
             "<body>",
-            "    $0",
+            "  $2",
             "</body>",
             "</html>"
         ],
@@ -21,7 +19,7 @@
     "Tailwind CDN": {
         "prefix": "tailwind",
         "body": [
-            "<script src=\"https://cdn.tailwindcss.com\"></script>"
+            "<script src=\"https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4\"></script>"
         ],
         "description": "Tailwind CDN"
     },
