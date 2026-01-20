@@ -2,7 +2,7 @@
     "name": "jetbrains-phpstorm",
     "displayName": "jetbrains-phpstorm",
     "description": "jetbrains-phpstorm",
-    "version": "1.3.7",
+    "version": "1.3.8",
     "engines": {
         "vscode": "^1.105.0"
     },
@@ -538,6 +538,9 @@
                 "strtoupper",
                 "stylesheet",
                 "tailwindcss",
+                "tabindex",
+                "fieldset",
+                "flexbox",
                 "Sundar",
                 "Pichai",
                 "Brownlee",

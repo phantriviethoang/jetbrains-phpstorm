@@ -795,6 +795,7 @@
 		"tests/php": "file_testclass",
 		"Feature/php": "file_pesttest",
 		"Unit/php": "file_pesttest",
+		"Browser/php": "file_pesttest",
 		"Tool/php": "file_trait",
 
 		"config/php": "file_php",
