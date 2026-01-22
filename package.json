@@ -2,7 +2,7 @@
     "name": "jetbrains-phpstorm",
     "displayName": "jetbrains-phpstorm",
     "description": "jetbrains-phpstorm",
-    "version": "1.3.8",
+    "version": "1.4.0",
     "engines": {
         "vscode": "^1.105.0"
     },
@@ -148,6 +148,7 @@
                 "storage/framework/views": true,
                 ".phpunit.result.cache": true
             },
+            "terminal.integrated.cursorWidth": 2,
             "terminal.integrated.fontSize": 15,
             "terminal.integrated.lineHeight": 1.2,
             "terminal.integrated.fontFamily": "JetBrains Mono, MonoLisa",
@@ -538,6 +539,11 @@
                 "strtoupper",
                 "stylesheet",
                 "tailwindcss",
+                "Ho_Chi_Minh",
+                "Thich",
+                "Nhat",
+                "Hanh",
+                "Minh",
                 "tabindex",
                 "fieldset",
                 "flexbox",
@@ -703,6 +709,10 @@
             {
                 "language": "javascriptreact",
                 "path": "./snippets/javascriptreact.json"
+            },
+            {
+                "language": "typescriptreact",
+                "path": "./snippets/typescriptreact.json"
             },
             {
                 "language": "php",
