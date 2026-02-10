@@ -2,7 +2,7 @@
     "name": "jetbrains-phpstorm",
     "displayName": "jetbrains-phpstorm",
     "description": "jetbrains-phpstorm",
-    "version": "1.4.0",
+    "version": "1.4.2",
     "engines": {
         "vscode": "^1.105.0"
     },
@@ -17,7 +17,7 @@
     ],
     "contributes": {
         "configurationDefaults": {
-            "editor.guides.indentation": false,
+            "editor.guides.indentation": true,
             "editor.glyphMargin": false,
             "editor.folding": true,
             "editor.renderWhitespace": "none",
@@ -34,7 +34,7 @@
             "editor.fontSize": 15,
             "editor.lineHeight": 30,
             "editor.fontFamily": "JetBrains Mono, MonoLisa",
-            "editor.fontLigatures": "'ss03', 'calt', 'dlig'",
+            "editor.fontLigatures": "'ss02",
             "editor.detectIndentation": false,
             "editor.wordWrap": "wordWrapColumn",
             "editor.copyWithSyntaxHighlighting": false,
@@ -88,7 +88,7 @@
             "editor.gotoLocation.multipleImplementations": "goto",
             "editor.gotoLocation.multipleTypeDefinitions": "goto",
             "workbench.startupEditor": "none",
-            "workbench.tips.enabled": true,
+            "workbench.tips.enabled": false,
             "workbench.activityBar.location": "hidden",
             "workbench.sideBar.location": "right",
             "workbench.tree.indent": 12,
@@ -138,9 +138,14 @@
             "search.smartCase": true,
             "search.useIgnoreFiles": false,
             "search.exclude": {
+                "**/node_modules": true,
+                "**/bower_components": true,
+                "**/*.code-search": true,
                 "vendor/": true,
                 "resources/views/vendor/**": false,
-                "**/node_modules": true,
+                "resources/js/actions/**": true,
+                "resources/js/routes/**": true,
+                "resources/js/wayfinder/**": true,
                 "**/dist": true,
                 "**/_ide_helper.php": true,
                 "**/composer.lock": true,
@@ -264,14 +269,6 @@
                 },
                 {
                     "before": [
-                        "q"
-                    ],
-                    "commands": [
-                        "workbench.action.navigateLast"
-                    ]
-                },
-                {
-                    "before": [
                         "<leader>",
                         "g"
                     ],
@@ -384,16 +381,6 @@
                 {
                     "before": [
                         "<leader>",
-                        "q"
-                    ],
-                    "commands": [
-                        "workbench.action.closeActiveEditor"
-                    ],
-                    "silent": true
-                },
-                {
-                    "before": [
-                        "<leader>",
                         "f"
                     ],
                     "commands": [
@@ -402,6 +389,15 @@
                 }
             ],
             "vim.visualModeKeyBindingsNonRecursive": [
+                {
+                    "before": [
+                        "<leader>",
+                        "m"
+                    ],
+                    "commands": [
+                        "editor.emmet.action.matchTag"
+                    ]
+                },
                 {
                     "before": [
                         "<leader>",
@@ -642,6 +638,25 @@
                 "amet",
                 "explicabo",
                 "sequi",
+                "Whiskerson",
+                "fluffykins",
+                "Ziroll",
+                "Walke",
+                "nums",
+                "Bulbasaur",
+                "Charmander",
+                "Squirtle",
+                "Michaelangelo",
+                "Geirangerfjord",
+                "Geiranger",
+                "Sunnmøre",
+                "Møre",
+                "Romsdal",
+                "Stranda",
+                "Picsum",
+                "navbars",
+                "nums",
+                "wayfinder",
                 "Laracasts",
                 "laravel",
                 "Lary",
@@ -649,6 +664,7 @@
                 "phpunit",
                 "NIGHTWATCH_ENABLED",
                 "inertiajs",
+                "Wayfinder",
                 "Jetstream",
                 "Breeze",
                 "linecap",
@@ -659,26 +675,6 @@
                 "Bobo",
                 "tailwind"
             ],
-            "splitHTMLAttributes.closingBracketOnNewLine": true,
-            "splitHTMLAttributes.sortOrder": [
-                [
-                    "^v-if",
-                    "^v-else",
-                    "^v-show",
-                    "^v-model",
-                    "^v-for",
-                    "^:key",
-                    "^key",
-                    "^v-",
-                    "^:",
-                    "^@click",
-                    "^@",
-                    "^id",
-                    "^class",
-                    "^.*=\""
-                ]
-            ],
-            "splitHTMLAttributes.tabSize": 4,
             "chat.mcp.gallery.enabled": true
         },
         "themes": [
@@ -705,6 +701,10 @@
         "snippets": [
             {
                 "path": "./snippets/global.json.code-snippets"
+            },
+            {
+                "language": "css",
+                "path": "./snippets/css.json"
             },
             {
                 "language": "javascriptreact",
